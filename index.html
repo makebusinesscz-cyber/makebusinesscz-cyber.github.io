@@ -6,23 +6,22 @@
 <title>Profe Carlos Zambrano · I.E. Isla Grande</title>
 <meta name="description" content="Página de las clases de matemáticas, geometría y estadística del profesor Carlos Zambrano en la Institución Educativa Isla Grande, Magangué: guías por grado y periodo, tareas, recursos y juegos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--rio:#0b4f8a;--rio2:#0a3d6b;--sol:#ffc533;--mango:#ff7a2f;--hoja:#1e8a4c;--bg:#f6f9fc;--ink:#14233a;--card:#fff;--soft:#e7f0f9}
+:root{--rio:#24548f;--rio2:#1b3a63;--sol:#e3b04b;--mango:#c0603a;--hoja:#3f7d58;--bg:#faf7f2;--ink:#22303f;--card:#fff;--soft:#eef2f6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;
+body{margin:0;color:var(--ink);font:17px/1.55 'Source Sans 3',system-ui,sans-serif;overflow-x:clip;
 background-color:var(--bg);
-background-image:linear-gradient(rgba(11,79,138,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,138,.07) 1px,transparent 1px),linear-gradient(rgba(11,79,138,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,138,.035) 1px,transparent 1px);
-background-size:100px 100px,100px 100px,20px 20px,20px 20px}
+}
 .ruler{height:34px;background:#ffd85c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='34'%3E%3Cg stroke='%2314233a' stroke-width='1.4'%3E%3Cpath d='M0.7 0v20M10 0v8M20 0v8M30 0v8M40 0v8M50 0v14M60 0v8M70 0v8M80 0v8M90 0v8'/%3E%3C/g%3E%3C/svg%3E") repeat-x;border-top:2px solid #c79a10;border-bottom:2px solid #c79a10;position:relative;overflow:hidden}
-.ruler span{position:absolute;bottom:3px;font:700 11px Nunito;color:#14233a}
+.ruler span{position:absolute;bottom:3px;font:700 11px sans-serif;color:#14233a}
 h2{display:flex;align-items:center;gap:12px}
 h2 .ic{width:46px;height:46px;flex:none}
-.sym{position:absolute;font-family:'Baloo 2',serif;font-weight:800;opacity:.13;pointer-events:none;animation:flo 9s ease-in-out infinite}
+.sym{position:absolute;font-family:Lora,serif;font-weight:800;opacity:.13;pointer-events:none;animation:flo 9s ease-in-out infinite}
 @keyframes flo{50%{transform:translateY(-12px) rotate(6deg)}}
 section{position:relative;overflow:hidden}
-h1,h2,h3{font-family:'Baloo 2',Nunito,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.08;margin:0 0 .4em}
 h2{font-size:clamp(30px,4.5vw,44px);color:var(--rio2)}
 a{color:var(--rio)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px;position:relative;z-index:1}
@@ -37,7 +36,7 @@ button,select,input{font:inherit}
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--rio2);color:#fff}
 nav .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
-nav b{font-family:'Baloo 2';font-size:21px;margin-right:auto}
+nav b{font-family:Lora;font-size:21px;margin-right:auto}
 nav b span{color:var(--sol)}
 nav .links{display:flex;gap:4px;overflow-x:auto;max-width:100%}
 nav .links a{flex:none}
@@ -46,11 +45,10 @@ nav .links a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:10p
 nav .links a:hover{background:rgba(255,255,255,.14)}
 </style>
 <nav><div class="wrap"><b>Profe <span>Carlos Zambrano</span></b><div class="links">
-<a href="#presentacion">Presentación</a><a href="#guias">Mis salones</a><a href="#tareas">Tareas</a><a href="#recursos">Recursos y juegos</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a></div></div></nav>
-<div class="ruler" aria-hidden="true" id="ruler"></div>
+<a href="#inicio">Inicio</a><a href="#guias">Mis salones</a><a href="#tareas">Tareas</a><a href="#recursos">Recursos y juegos</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a></div></div></nav>
 
 <style>
-.hero{background:radial-gradient(ellipse at 20% 0%,#1b6fb5 0%,var(--rio) 40%,var(--rio2) 100%);color:#fff;padding:0;overflow:hidden;position:relative}
+.hero{background:var(--rio2);color:#fff;padding:0;overflow:hidden;position:relative}
 .hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
 .hero .wrap{position:relative}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;align-items:center;padding-top:40px}
@@ -76,23 +74,22 @@ nav .links a:hover{background:rgba(255,255,255,.14)}
 <path d="M0 120 A70 70 0 0 1 140 120 Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3"/>
 <path d="M30 120 A40 40 0 0 1 110 120" fill="none" stroke="#fff" stroke-width="2"/>
 <g stroke="#fff" stroke-width="2"><path d="M70 120 V54"/><path d="M70 120 L21 71"/><path d="M70 120 L119 71"/><path d="M70 120 L5 98"/><path d="M70 120 L135 98"/></g>
-<text x="58" y="48" font-size="13" fill="#fff" font-family="Nunito" font-weight="800">90°</text></g>
+<text x="58" y="48" font-size="13" fill="#fff" font-family="Source Sans 3" font-weight="800">90°</text></g>
 <g transform="translate(150 150) rotate(-18)"><path d="M0 0 L0 -90 L8 -96 L16 -90 L16 0" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><circle cx="8" cy="-100" r="8" fill="#ff7a2f" stroke="#14233a" stroke-width="2.5"/>
 <path d="M6 -94 L-26 -8" stroke="#ccd6e0" stroke-width="7" stroke-linecap="round"/><path d="M-26 -8 L-29 2" stroke="#14233a" stroke-width="3"/></g>
-<circle cx="440" cy="90" r="52" fill="#ffc533"/>
-<g stroke="#ffc533" stroke-width="6" stroke-linecap="round" opacity=".8"><path d="M440 18v-14M440 176v14M512 90h14M354 90h-14M491 39l10-10M389 141l-10 10M491 141l10 10M389 39l-10-10"/></g>
-<path d="M0 250 Q140 210 280 245 T560 240 V420 H0Z" fill="#1e8a4c"/>
-<path d="M0 290 Q140 265 280 290 T560 285 V420 H0Z" fill="#3fa3e0"/>
-<path d="M0 330 Q140 310 280 332 T560 328 V420 H0Z" fill="#2a86c8"/>
+<circle cx="440" cy="90" r="52" fill="#e3b04b"/>
+<g stroke="#e3b04b" stroke-width="6" stroke-linecap="round" opacity=".8"><path d="M440 18v-14M440 176v14M512 90h14M354 90h-14M491 39l10-10M389 141l-10 10M491 141l10 10M389 39l-10-10"/></g>
+<path d="M0 250 Q140 210 280 245 T560 240 V420 H0Z" fill="#3f7d58"/>
+<path d="M0 290 Q140 265 280 290 T560 285 V420 H0Z" fill="#4a7fb5"/>
+<path d="M0 330 Q140 310 280 332 T560 328 V420 H0Z" fill="#3a6a9e"/>
 <g transform="translate(190 268)"><path d="M0 0 H150 L128 22 H22Z" fill="#8b5a2b" stroke="#3a2410" stroke-width="3"/><circle cx="62" cy="-22" r="11" fill="#c68642"/><path d="M62 -11 V0" stroke="#14233a" stroke-width="7"/><path d="M75 -14 L130 -60" stroke="#5a3b1a" stroke-width="5"/></g>
-<g transform="translate(60 222)"><rect x="-8" y="-70" width="16" height="72" fill="#6b4423"/><circle cx="0" cy="-86" r="34" fill="#2ca02c"/><circle cx="-24" cy="-70" r="22" fill="#1e8a4c"/></g>
-<g font-family="Baloo 2,sans-serif" font-weight="800" fill="#fff">
+<g transform="translate(60 222)"><rect x="-8" y="-70" width="16" height="72" fill="#6b4423"/><circle cx="0" cy="-86" r="34" fill="#4f8a5f"/><circle cx="-24" cy="-70" r="22" fill="#3f7d58"/></g>
+<g font-family="Lora,Georgia,serif" font-weight="800" fill="#fff">
 <path d="M40 385 H520" stroke="#fff" stroke-width="4"/><path d="M520 385 l-12 -7 v14z"/>
 <g stroke="#fff" stroke-width="3"><path d="M80 377v16M160 377v16M240 377v16M320 377v16M400 377v16M480 377v16"/></g>
 <text x="74" y="412" font-size="20">−2</text><text x="154" y="412" font-size="20">−1</text><text x="236" y="412" font-size="20">0</text><text x="316" y="412" font-size="20">1</text><text x="396" y="412" font-size="20">2</text><text x="476" y="412" font-size="20">3</text>
 <circle cx="273" cy="385" r="8" fill="#ffc533"/><text x="250" y="366" font-size="20" fill="#ffc533">√2−1</text>
 </g>
-<g font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#ffffff" opacity=".9"><text x="300" y="70">π</text><text x="250" y="150">¾</text><text x="350" y="190">x²</text><text x="130" y="80">÷</text><text x="200" y="40">%</text></g>
 </svg>
 </div></header>
 
@@ -127,7 +124,7 @@ nav .links a:hover{background:rgba(255,255,255,.14)}
 .subj{background:var(--card);border-radius:18px;padding:18px;border-top:8px solid var(--c);box-shadow:0 2px 10px rgba(20,35,58,.07)}
 .subj{position:relative;overflow:hidden}
 .subj h3{font-size:26px;color:var(--c)}
-.subj .big{position:absolute;right:10px;top:4px;font-family:'Baloo 2';font-size:60px;font-weight:800;color:var(--c);opacity:.12}
+.subj .big{position:absolute;right:10px;top:4px;font-family:Lora;font-size:60px;font-weight:800;color:var(--c);opacity:.12}
 .per{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #e3e9f0}
 .per a{background:var(--c);color:#fff;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:10px;white-space:nowrap}
 .per .soon{color:#6b7a8c;font-size:14px;font-weight:700}
@@ -141,12 +138,11 @@ nav .links a:hover{background:rgba(255,255,255,.14)}
 <p class="note">Las guías se publican al inicio de cada periodo. Si una dice “Próximamente”, todavía no está lista.</p>
 </div></section>
 
-<div class="ruler" aria-hidden="true"></div>
 <style>
 #tareas{background:var(--soft)}
 .tgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px}
 .task{background:#fff;border-radius:16px;padding:14px 16px;margin-bottom:12px;display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;border-left:6px solid var(--c)}
-.date{text-align:center;font-family:'Baloo 2';line-height:1}
+.date{text-align:center;font-family:Lora;line-height:1}
 .date b{display:block;font-size:30px;color:var(--c)}
 .task h3{font-size:19px;margin:0}
 .task p{margin:2px 0 0;font-size:15px}
@@ -175,12 +171,12 @@ nav .links a:hover{background:rgba(255,255,255,.14)}
 <style>
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:34px}
 .res a{background:#fff;border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);box-shadow:0 2px 10px rgba(20,35,58,.07);display:block}
-.res a b{display:block;font-family:'Baloo 2';font-size:21px;color:var(--rio)}
+.res a b{display:block;font-family:Lora;font-size:21px;color:var(--rio)}
 .res a span{font-size:15px}
 .game{background:var(--rio2);color:#fff;border-radius:22px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:center}
 .game h3{font-size:32px;color:var(--sol)}
 .game select{padding:10px;border-radius:10px;border:0;min-height:44px;margin:6px 0 12px}
-.q{font-family:'Baloo 2';font-size:clamp(34px,6vw,54px);text-align:center;background:rgba(255,255,255,.1);border-radius:16px;padding:16px}
+.q{font-family:Lora;font-size:clamp(34px,6vw,54px);text-align:center;background:rgba(255,255,255,.1);border-radius:16px;padding:16px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 .opts button{background:#fff;color:var(--ink);border:0;border-radius:12px;padding:12px;font-weight:800;font-size:20px;cursor:pointer;min-height:48px}
 .opts button.ok{background:#7be09b}.opts button.no{background:#ff9b9b}
@@ -202,7 +198,6 @@ nav .links a:hover{background:rgba(255,255,255,.14)}
 <div><div class="q" id="q">…</div><div class="opts" id="opts"></div><div class="msg" id="msg" aria-live="polite"></div></div>
 </div></div></section>
 
-<div class="ruler" aria-hidden="true"></div>
 <style>
 #noticias{background:#fff}
 .news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
@@ -216,7 +211,6 @@ nav .links a:hover{background:rgba(255,255,255,.14)}
 <div class="news" id="news"></div>
 </div></section>
 
-<div class="ruler" aria-hidden="true"></div>
 <style>
 #contacto{background:var(--rio2);color:#fff}
 #contacto h2{color:var(--sol)}
@@ -235,7 +229,7 @@ footer{background:#071f38;color:#c8d6e6;text-align:center;padding:18px;font-size
 
 <script>
 {
-const C={mat:'#0b4f8a',geo:'#1e8a4c',est:'#d4560b'};
+const C={mat:'#24548f',geo:'#3f7d58',est:'#b4572f'};
 const NAMES={mat:'Matemáticas',geo:'Geometría',est:'Estadística'};
 const BIG={mat:'x²+√',geo:'△∠',est:'x̄ %'};
 const PLAN={'6.°':['mat','geo','est'],'7.°':['mat','est'],'8.°':['mat','geo','est'],'10-1':['geo','est'],'10-2':['geo','est']};
@@ -244,14 +238,9 @@ const gb=document.getElementById('grades'),sb=document.getElementById('subjects'
 let grade='6.°';try{grade=localStorage.getItem('grado')||grade}catch(e){}
 if(!PLAN[grade])grade='6.°';
 function drawGrades(){gb.innerHTML=Object.keys(PLAN).map(g=>`<button aria-pressed="${g===grade}" data-g="${g}">${g.startsWith("10")?"Salón ":"Grado "}${g}</button>`).join('')}
-function drawSubjects(){sb.innerHTML=PLAN[grade].map(s=>`<div class="subj" style="--c:${C[s]}"><span class="big">${BIG[s]}</span><h3>${NAMES[s]} ${grade}</h3>${[1,2,3,4].map(p=>{const f=FILES[`${s}-${grade}-${p}`];return `<div class="per"><span><b>Periodo ${['I','II','III','IV'][p-1]}</b></span>${f?`<a href="${f}" download>Descargar guía</a>`:'<span class="soon">Próximamente</span>'}</div>`}).join('')}</div>`).join('')}
+function drawSubjects(){sb.innerHTML=PLAN[grade].map(s=>`<div class="subj" style="--c:${C[s]}"><span class="big">${BIG[s]}</span><h3>${NAMES[s]} ${grade}</h3>${[1,2,3,4].map(p=>{const f=FILES[`${s}-${grade}-${p}`];return `<div class="per"><span><b>Periodo ${['I','II','III','IV'][p-1]}</b></span>${f?`<a href="${f}" download title="Descargar la guía en Word">Descargar guía</a>`:'<span class="soon">Próximamente</span>'}</div>`}).join('')}</div>`).join('')}
 gb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;grade=b.dataset.g;try{localStorage.setItem('grado',grade)}catch(e){}drawGrades();drawSubjects()});
 drawGrades();drawSubjects();
-const SY=['π','√','∑','∞','÷','×','%','∠','△','x²','½','≈','≠','θ','∫','±'];
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.querySelectorAll('section').forEach((sec,i)=>{for(let k=0;k<7;k++){const e=document.createElement('span');e.className='sym';e.textContent=SY[(i*5+k*3)%SY.length];
- e.style.left=((k*137+i*53)%96)+'%';e.style.top=((k*61+i*29)%88)+'%';e.style.fontSize=(34+((k*17+i*7)%46))+'px';e.style.color=['#0b4f8a','#ff7a2f','#1e8a4c'][(k+i)%3];e.style.animationDelay=(-k*1.3)+'s';if(reduce)e.style.animation='none';e.setAttribute('aria-hidden','true');sec.prepend(e)}});
-document.querySelectorAll('.ruler').forEach(r=>{let h='';for(let n=0;n<40;n++)h+=`<span style="left:${n*100+4}px">${n}</span>`;r.innerHTML=h});
 
 const now=new Date();
 const d=(n)=>{const x=new Date(now.getFullYear(),now.getMonth(),now.getDate()+n);return x};
@@ -295,5 +284,5 @@ oe.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||oe.dat
 mode.addEventListener('change',()=>{streak=0;next()});next();
 }
 </script>
-</body>
+<style>.page-hidden{display:none!important}nav .links a.on{box-shadow:inset 0 -3px 0 var(--sol)}h2 .ic,.subj .big,.sym,.ruler{display:none!important}h1,h2,h3{font-weight:600;letter-spacing:-.01em;line-height:1.2}h2{font-size:clamp(28px,3.6vw,38px);padding-bottom:10px;border-bottom:2px solid var(--sol);display:inline-block}.card,.subj,.task,.res a,.cal,.news article{border-radius:6px!important;box-shadow:none!important;border:1px solid #e3dccf}.subj{border-top:4px solid var(--c)!important}.task{border-left:4px solid var(--c)!important}.btn{border-radius:6px;font-weight:700}.grades button,.per a,.opts button,.calhead button{border-radius:6px}.game{border-radius:8px}.q{border-radius:6px}.chips span{border-radius:4px;font-weight:600}.hero h1 em{color:#f1d28f}section{padding:48px 0}#presentacion,#guias{background:transparent}nav{border-bottom:3px solid var(--sol)}.hero::before{display:none}.hero{padding-bottom:0}nav b{font-weight:600}footer{background:var(--rio2)}a,button,.btn,.per a,.grades button,.opts button,.calhead button,.res a,nav .links a{cursor:pointer}.per a{position:relative;z-index:2;display:inline-flex;align-items:center;gap:7px;transition:transform .12s,filter .12s,box-shadow .12s}.per a::before{content:'';width:15px;height:15px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M6 10l6 6 6-6M4 21h16'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M6 10l6 6 6-6M4 21h16'/%3E%3C/svg%3E") center/contain no-repeat}.per a:hover,.btn:hover,.grades button:hover,.opts button:hover,.calhead button:hover{filter:brightness(1.12);transform:translateY(-1px);box-shadow:0 3px 8px rgba(0,0,0,.15)}.per a:active,.btn:active,.grades button:active,.opts button:active{transform:translateY(1px);box-shadow:none}.btn,.grades button,.opts button,.calhead button{transition:transform .12s,filter .12s,box-shadow .12s}.res a{transition:border-color .12s,transform .12s}.res a:hover{border-color:var(--rio)!important;transform:translateY(-2px)}nav .links a{transition:background .12s}.subj .big{pointer-events:none}</style><script>(function(){const hero=document.querySelector('.hero');const ids=['presentacion','guias','tareas','recursos','noticias','contacto'];const links=[...document.querySelectorAll('nav .links a')];function show(){let h=(location.hash||'#inicio').slice(1);if(h==='presentacion'||!ids.includes(h))h='inicio';hero.classList.toggle('page-hidden',h!=='inicio');ids.forEach(i=>{const s=document.getElementById(i);s.classList.toggle('page-hidden',!(i===h||(h==='inicio'&&i==='presentacion')))});links.forEach(x=>x.classList.toggle('on',x.getAttribute('href')==='#'+h));window.scrollTo(0,0)}addEventListener('hashchange',show);show()})();</script></body>
 </html>

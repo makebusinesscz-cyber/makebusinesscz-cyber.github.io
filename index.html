@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profe Carlos Zambrano · I.E. Isla Grande</title>
+<meta name="description" content="Página de las clases de matemáticas, geometría y estadística del profesor Carlos Zambrano en la Institución Educativa Isla Grande, Magangué: guías por grado y periodo, tareas, recursos y juegos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--rio:#0b4f8a;--rio2:#0a3d6b;--sol:#ffc533;--mango:#ff7a2f;--hoja:#1e8a4c;--bg:#f6f9fc;--ink:#14233a;--card:#fff;--soft:#e7f0f9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;
+background-color:var(--bg);
+background-image:linear-gradient(rgba(11,79,138,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,138,.07) 1px,transparent 1px),linear-gradient(rgba(11,79,138,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,138,.035) 1px,transparent 1px);
+background-size:100px 100px,100px 100px,20px 20px,20px 20px}
+.ruler{height:34px;background:#ffd85c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='34'%3E%3Cg stroke='%2314233a' stroke-width='1.4'%3E%3Cpath d='M0.7 0v20M10 0v8M20 0v8M30 0v8M40 0v8M50 0v14M60 0v8M70 0v8M80 0v8M90 0v8'/%3E%3C/g%3E%3C/svg%3E") repeat-x;border-top:2px solid #c79a10;border-bottom:2px solid #c79a10;position:relative;overflow:hidden}
+.ruler span{position:absolute;bottom:3px;font:700 11px Nunito;color:#14233a}
+h2{display:flex;align-items:center;gap:12px}
+h2 .ic{width:46px;height:46px;flex:none}
+.sym{position:absolute;font-family:'Baloo 2',serif;font-weight:800;opacity:.13;pointer-events:none;animation:flo 9s ease-in-out infinite}
+@keyframes flo{50%{transform:translateY(-12px) rotate(6deg)}}
+section{position:relative;overflow:hidden}
+h1,h2,h3{font-family:'Baloo 2',Nunito,sans-serif;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.5vw,44px);color:var(--rio2)}
+a{color:var(--rio)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px;position:relative;z-index:1}
+section{padding:56px 0}
+button,select,input{font:inherit}
+:focus-visible{outline:3px solid var(--mango);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--rio2);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:'Baloo 2';font-size:21px;margin-right:auto}
+nav b span{color:var(--sol)}
+nav .links{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+nav .links a{flex:none}
+@media(max-width:700px){nav .links{width:100%;padding-bottom:6px}}
+nav .links a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:10px;white-space:nowrap;font-weight:700}
+nav .links a:hover{background:rgba(255,255,255,.14)}
+</style>
+<nav><div class="wrap"><b>Profe <span>Carlos Zambrano</span></b><div class="links">
+<a href="#presentacion">Presentación</a><a href="#guias">Mis salones</a><a href="#tareas">Tareas</a><a href="#recursos">Recursos y juegos</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a></div></div></nav>
+<div class="ruler" aria-hidden="true" id="ruler"></div>
+
+<style>
+.hero{background:radial-gradient(ellipse at 20% 0%,#1b6fb5 0%,var(--rio) 40%,var(--rio2) 100%);color:#fff;padding:0;overflow:hidden;position:relative}
+.hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.hero .wrap{position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;align-items:center;padding-top:40px}
+.hero h1{font-size:clamp(36px,5.6vw,58px)}
+.hero h1 em{font-style:normal;color:var(--sol)}
+.hero p{font-size:19px;max-width:34em;opacity:.95}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.chips span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:6px 12px;border-radius:99px;font-weight:700;font-size:15px}
+.btn{display:inline-block;background:var(--sol);color:var(--ink);font-weight:800;padding:13px 22px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;min-height:44px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff;margin-left:8px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.btn.alt{margin:10px 0 0}}
+</style>
+<header class="hero"><div class="wrap">
+<div>
+<h1>Profe <em>Carlos Zambrano</em></h1>
+<p>Matemáticas, geometría y estadística en la <strong>Institución Educativa Isla Grande</strong>, Magangué. Aquí encuentras las guías de cada salón y periodo, las tareas, recursos para practicar y juegos.</p>
+<div class="chips"><span>6.°</span><span>7.°</span><span>8.°</span><span>10-1</span><span>10-2</span></div>
+<a class="btn" href="#guias">Ir a mi salón</a><a class="btn alt" href="#recursos">Jugar y practicar</a>
+</div>
+<svg viewBox="0 0 560 420" role="img" aria-label="Dibujo de un río con una canoa, un sol y la recta numérica">
+<g transform="translate(40 40)" opacity=".95">
+<path d="M0 120 A70 70 0 0 1 140 120 Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3"/>
+<path d="M30 120 A40 40 0 0 1 110 120" fill="none" stroke="#fff" stroke-width="2"/>
+<g stroke="#fff" stroke-width="2"><path d="M70 120 V54"/><path d="M70 120 L21 71"/><path d="M70 120 L119 71"/><path d="M70 120 L5 98"/><path d="M70 120 L135 98"/></g>
+<text x="58" y="48" font-size="13" fill="#fff" font-family="Nunito" font-weight="800">90°</text></g>
+<g transform="translate(150 150) rotate(-18)"><path d="M0 0 L0 -90 L8 -96 L16 -90 L16 0" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><circle cx="8" cy="-100" r="8" fill="#ff7a2f" stroke="#14233a" stroke-width="2.5"/>
+<path d="M6 -94 L-26 -8" stroke="#ccd6e0" stroke-width="7" stroke-linecap="round"/><path d="M-26 -8 L-29 2" stroke="#14233a" stroke-width="3"/></g>
+<circle cx="440" cy="90" r="52" fill="#ffc533"/>
+<g stroke="#ffc533" stroke-width="6" stroke-linecap="round" opacity=".8"><path d="M440 18v-14M440 176v14M512 90h14M354 90h-14M491 39l10-10M389 141l-10 10M491 141l10 10M389 39l-10-10"/></g>
+<path d="M0 250 Q140 210 280 245 T560 240 V420 H0Z" fill="#1e8a4c"/>
+<path d="M0 290 Q140 265 280 290 T560 285 V420 H0Z" fill="#3fa3e0"/>
+<path d="M0 330 Q140 310 280 332 T560 328 V420 H0Z" fill="#2a86c8"/>
+<g transform="translate(190 268)"><path d="M0 0 H150 L128 22 H22Z" fill="#8b5a2b" stroke="#3a2410" stroke-width="3"/><circle cx="62" cy="-22" r="11" fill="#c68642"/><path d="M62 -11 V0" stroke="#14233a" stroke-width="7"/><path d="M75 -14 L130 -60" stroke="#5a3b1a" stroke-width="5"/></g>
+<g transform="translate(60 222)"><rect x="-8" y="-70" width="16" height="72" fill="#6b4423"/><circle cx="0" cy="-86" r="34" fill="#2ca02c"/><circle cx="-24" cy="-70" r="22" fill="#1e8a4c"/></g>
+<g font-family="Baloo 2,sans-serif" font-weight="800" fill="#fff">
+<path d="M40 385 H520" stroke="#fff" stroke-width="4"/><path d="M520 385 l-12 -7 v14z"/>
+<g stroke="#fff" stroke-width="3"><path d="M80 377v16M160 377v16M240 377v16M320 377v16M400 377v16M480 377v16"/></g>
+<text x="74" y="412" font-size="20">−2</text><text x="154" y="412" font-size="20">−1</text><text x="236" y="412" font-size="20">0</text><text x="316" y="412" font-size="20">1</text><text x="396" y="412" font-size="20">2</text><text x="476" y="412" font-size="20">3</text>
+<circle cx="273" cy="385" r="8" fill="#ffc533"/><text x="250" y="366" font-size="20" fill="#ffc533">√2−1</text>
+</g>
+<g font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#ffffff" opacity=".9"><text x="300" y="70">π</text><text x="250" y="150">¾</text><text x="350" y="190">x²</text><text x="130" y="80">÷</text><text x="200" y="40">%</text></g>
+</svg>
+</div></header>
+
+<style>
+#presentacion .pg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:26px;align-items:start}
+#presentacion .card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 10px rgba(20,35,58,.07)}
+#presentacion ul{padding-left:20px;margin:6px 0}
+#presentacion table{width:100%;border-collapse:collapse;font-size:15px}
+#presentacion td,#presentacion th{padding:8px 6px;border-bottom:1px solid #e3e9f0;text-align:left}
+#presentacion th{color:var(--rio2)}
+@media(max-width:820px){#presentacion .pg{grid-template-columns:1fr}}
+</style>
+<section id="presentacion"><div class="wrap">
+<h2><svg class="ic" viewBox="0 0 48 48"><circle cx="24" cy="16" r="9" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><path d="M8 44c0-10 7-16 16-16s16 6 16 16z" fill="#0b4f8a" stroke="#14233a" stroke-width="2.5"/><path d="M33 6l8 8-3 3-8-8z" fill="#ff7a2f"/></svg>Presentación</h2>
+<div class="pg">
+<div class="card"><p>¡Bienvenidos! Soy el profesor <strong>Carlos Zambrano</strong>, licenciado en Matemáticas y docente de la Institución Educativa Isla Grande. En esta página publico las guías de cada periodo, las tareas y recursos para que estudiantes y acudientes puedan seguir el trabajo de clase desde la casa o el celular.</p>
+<p>Las guías siguen la <strong>malla curricular del colegio</strong> y se publican al inicio de cada periodo. Cada una tiene conceptos, ejemplos resueltos, actividades, juegos, una prueba tipo Saber y una autoevaluación.</p>
+<p><strong>Para cada clase trae:</strong></p><ul><li>La guía del periodo (impresa o en el celular).</li><li>Cuaderno, lápiz, borrador y regla.</li><li>Compás y calculadora cuando la guía lo pida.</li></ul></div>
+<div class="card"><table><thead><tr><th>Salón</th><th>Asignaturas</th></tr></thead><tbody>
+<tr><td><b>6.°</b></td><td>Matemáticas · Geometría · Estadística</td></tr>
+<tr><td><b>7.°</b></td><td>Matemáticas · Estadística</td></tr>
+<tr><td><b>8.°</b></td><td>Matemáticas · Geometría · Estadística</td></tr>
+<tr><td><b>10-1</b></td><td>Geometría · Estadística</td></tr>
+<tr><td><b>10-2</b></td><td>Geometría · Estadística</td></tr></tbody></table></div>
+</div></div></section>
+
+<style>
+.grades{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 22px}
+.grades button{border:2px solid var(--rio);background:#fff;color:var(--rio);padding:9px 18px;border-radius:12px;font-weight:800;cursor:pointer;min-height:44px}
+.grades button[aria-pressed=true]{background:var(--rio);color:#fff}
+.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.subj{background:var(--card);border-radius:18px;padding:18px;border-top:8px solid var(--c);box-shadow:0 2px 10px rgba(20,35,58,.07)}
+.subj{position:relative;overflow:hidden}
+.subj h3{font-size:26px;color:var(--c)}
+.subj .big{position:absolute;right:10px;top:4px;font-family:'Baloo 2';font-size:60px;font-weight:800;color:var(--c);opacity:.12}
+.per{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #e3e9f0}
+.per a{background:var(--c);color:#fff;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:10px;white-space:nowrap}
+.per .soon{color:#6b7a8c;font-size:14px;font-weight:700}
+.note{font-size:14px;color:#5c6b7e;margin-top:16px}
+</style>
+<section id="guias"><div class="wrap">
+<h2><svg class="ic" viewBox="0 0 48 48"><path d="M4 44 L44 44 L4 4 Z" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><path d="M12 36 L24 36 L12 24 Z" fill="#f6f9fc" stroke="#14233a" stroke-width="2"/><g stroke="#14233a" stroke-width="2"><path d="M8 44v-4M14 44v-3M20 44v-4M26 44v-3M32 44v-4M38 44v-3"/></g></svg>Mis salones</h2>
+<p>Elige tu salón. Las guías se descargan en Word para imprimirlas o leerlas en el celular.</p>
+<div class="grades" id="grades"></div>
+<div class="subjects" id="subjects"></div>
+<p class="note">Las guías se publican al inicio de cada periodo. Si una dice “Próximamente”, todavía no está lista.</p>
+</div></section>
+
+<div class="ruler" aria-hidden="true"></div>
+<style>
+#tareas{background:var(--soft)}
+.tgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px}
+.task{background:#fff;border-radius:16px;padding:14px 16px;margin-bottom:12px;display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;border-left:6px solid var(--c)}
+.date{text-align:center;font-family:'Baloo 2';line-height:1}
+.date b{display:block;font-size:30px;color:var(--c)}
+.task h3{font-size:19px;margin:0}
+.task p{margin:2px 0 0;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:800;background:var(--soft);padding:2px 8px;border-radius:8px;margin-top:4px}
+.cal{background:#fff;border-radius:18px;padding:16px}
+.cal table{width:100%;border-collapse:collapse;text-align:center;font-weight:700}
+.cal th{color:#6b7a8c;font-size:14px;padding:6px 0}
+.cal td{padding:8px 0;border-radius:10px}
+.cal td.has{background:var(--sol)}
+.cal td.today{outline:3px solid var(--rio)}
+.calhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.calhead button{border:0;background:var(--soft);border-radius:10px;width:44px;height:44px;font-size:20px;cursor:pointer}
+.sample{font-size:13px;color:#5c6b7e}
+@media(max-width:820px){.tgrid{grid-template-columns:1fr}}
+</style>
+<section id="tareas"><div class="wrap">
+<h2><svg class="ic" viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="34" rx="5" fill="#fff" stroke="#14233a" stroke-width="2.5"/><path d="M5 18h38" stroke="#14233a" stroke-width="2.5"/><rect x="5" y="9" width="38" height="9" rx="4" fill="#ff7a2f"/><g fill="#0b4f8a"><circle cx="14" cy="27" r="3"/><circle cx="24" cy="27" r="3"/><circle cx="34" cy="27" r="3"/><circle cx="14" cy="36" r="3"/><circle cx="24" cy="36" r="3" fill="#ffc533"/></g><path d="M14 5v8M34 5v8" stroke="#14233a" stroke-width="3" stroke-linecap="round"/></svg>Tareas y calendario</h2>
+<p class="sample">Tareas de ejemplo: el profesor las cambia cada semana.</p>
+<div class="tgrid">
+<div id="tasks"></div>
+<div class="cal"><div class="calhead"><button id="prev" aria-label="Mes anterior">‹</button><strong id="mlabel"></strong><button id="next" aria-label="Mes siguiente">›</button></div>
+<table><thead><tr><th>L</th><th>M</th><th>M</th><th>J</th><th>V</th><th>S</th><th>D</th></tr></thead><tbody id="cal"></tbody></table>
+<p class="sample">Los días en amarillo tienen entrega.</p></div>
+</div></div></section>
+
+<style>
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:34px}
+.res a{background:#fff;border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);box-shadow:0 2px 10px rgba(20,35,58,.07);display:block}
+.res a b{display:block;font-family:'Baloo 2';font-size:21px;color:var(--rio)}
+.res a span{font-size:15px}
+.game{background:var(--rio2);color:#fff;border-radius:22px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:center}
+.game h3{font-size:32px;color:var(--sol)}
+.game select{padding:10px;border-radius:10px;border:0;min-height:44px;margin:6px 0 12px}
+.q{font-family:'Baloo 2';font-size:clamp(34px,6vw,54px);text-align:center;background:rgba(255,255,255,.1);border-radius:16px;padding:16px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.opts button{background:#fff;color:var(--ink);border:0;border-radius:12px;padding:12px;font-weight:800;font-size:20px;cursor:pointer;min-height:48px}
+.opts button.ok{background:#7be09b}.opts button.no{background:#ff9b9b}
+.score{display:flex;gap:16px;font-weight:800;margin-top:10px;flex-wrap:wrap}
+.msg{min-height:1.5em;font-weight:700;margin-top:8px}
+@media(max-width:820px){.game{grid-template-columns:1fr}}
+</style>
+<section id="recursos"><div class="wrap">
+<h2><svg class="ic" viewBox="0 0 48 48"><rect x="8" y="3" width="32" height="42" rx="5" fill="#0b4f8a" stroke="#14233a" stroke-width="2.5"/><rect x="13" y="8" width="22" height="9" rx="2" fill="#bfe6c9"/><g fill="#ffc533"><rect x="13" y="21" width="6" height="5" rx="1"/><rect x="21" y="21" width="6" height="5" rx="1"/><rect x="29" y="21" width="6" height="5" rx="1" fill="#ff7a2f"/><rect x="13" y="29" width="6" height="5" rx="1"/><rect x="21" y="29" width="6" height="5" rx="1"/><rect x="29" y="29" width="6" height="13" rx="1" fill="#ff7a2f"/><rect x="13" y="37" width="14" height="5" rx="1"/></g></svg>Recursos y juegos</h2>
+<p>Páginas gratuitas para repasar en casa o en el aula.</p>
+<div class="res" id="res"></div>
+<div class="game">
+<div><h3>Reto rápido</h3>
+<p>Responde todas las que puedas. Cada acierto suma un punto y cada racha de 5 aciertos gana una estrella.</p>
+<label for="mode">Tema:</label><br>
+<select id="mode"><option value="ent">Suma y resta de enteros</option><option value="mul">Ley de los signos</option><option value="fra">Suma de fracciones</option><option value="ecu">Ecuaciones sencillas</option><option value="por">Porcentajes</option></select>
+<div class="score"><span>Puntos: <b id="pts">0</b></span><span>Racha: <b id="streak">0</b></span><span>Estrellas: <b id="stars">0</b></span></div>
+</div>
+<div><div class="q" id="q">…</div><div class="opts" id="opts"></div><div class="msg" id="msg" aria-live="polite"></div></div>
+</div></div></section>
+
+<div class="ruler" aria-hidden="true"></div>
+<style>
+#noticias{background:#fff}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.news article{border-radius:16px;padding:18px;background:var(--bg);border-top:6px solid var(--mango)}
+.news h3{font-size:22px}
+.news time{font-weight:800;color:var(--mango);font-size:14px}
+</style>
+<section id="noticias"><div class="wrap">
+<h2><svg class="ic" viewBox="0 0 48 48"><rect x="4" y="8" width="34" height="34" rx="4" fill="#fff" stroke="#14233a" stroke-width="2.5"/><path d="M38 16h6v22a4 4 0 0 1-8 0" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><rect x="9" y="13" width="24" height="9" fill="#ff7a2f"/><path d="M9 28h24M9 34h16" stroke="#14233a" stroke-width="2.5"/></svg>Noticias</h2>
+<p class="sample">Noticias de ejemplo: el profesor las actualiza.</p>
+<div class="news" id="news"></div>
+</div></section>
+
+<div class="ruler" aria-hidden="true"></div>
+<style>
+#contacto{background:var(--rio2);color:#fff}
+#contacto h2{color:var(--sol)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.cgrid div{background:rgba(255,255,255,.08);border-radius:16px;padding:18px}
+footer{background:#071f38;color:#c8d6e6;text-align:center;padding:18px;font-size:14px}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section id="contacto"><div class="wrap">
+<h2><svg class="ic" viewBox="0 0 48 48"><rect x="4" y="10" width="40" height="28" rx="4" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><path d="M5 12l19 15 19-15" fill="none" stroke="#14233a" stroke-width="2.5"/></svg>Contacto</h2>
+<div class="cgrid">
+<div><h3>Prof. Carlos Zambrano</h3><p>Licenciado en Matemáticas. Docente de matemáticas, geometría y estadística.</p><p><strong>Institución Educativa Isla Grande</strong><br>Municipio de Magangué, Bolívar</p></div>
+<div><h3>¿Tienes una duda?</h3><p>Pregúntale al profesor en clase o con tu director de grupo. Los acudientes pueden pedir una cita en la secretaría del colegio.</p><p>Horario de atención a padres: ________________</p></div>
+</div></div></section>
+<footer>Profe Carlos Zambrano · Institución Educativa Isla Grande · Magangué · 2027</footer>
+
+<script>
+{
+const C={mat:'#0b4f8a',geo:'#1e8a4c',est:'#d4560b'};
+const NAMES={mat:'Matemáticas',geo:'Geometría',est:'Estadística'};
+const BIG={mat:'x²+√',geo:'△∠',est:'x̄ %'};
+const PLAN={'6.°':['mat','geo','est'],'7.°':['mat','est'],'8.°':['mat','geo','est'],'10-1':['geo','est'],'10-2':['geo','est']};
+const FILES={'mat-6.°-1':'Guia%20Matematicas%206%20-%20I%20Periodo%202027%20v2.docx','mat-7.°-1':'Guia%20Matematicas%207%20-%20I%20Periodo%202027.docx','mat-8.°-1':'Guia%20Matematicas%208%20-%20I%20Periodo%202027.docx'};
+const gb=document.getElementById('grades'),sb=document.getElementById('subjects');
+let grade='6.°';try{grade=localStorage.getItem('grado')||grade}catch(e){}
+if(!PLAN[grade])grade='6.°';
+function drawGrades(){gb.innerHTML=Object.keys(PLAN).map(g=>`<button aria-pressed="${g===grade}" data-g="${g}">${g.startsWith("10")?"Salón ":"Grado "}${g}</button>`).join('')}
+function drawSubjects(){sb.innerHTML=PLAN[grade].map(s=>`<div class="subj" style="--c:${C[s]}"><span class="big">${BIG[s]}</span><h3>${NAMES[s]} ${grade}</h3>${[1,2,3,4].map(p=>{const f=FILES[`${s}-${grade}-${p}`];return `<div class="per"><span><b>Periodo ${['I','II','III','IV'][p-1]}</b></span>${f?`<a href="${f}" download>Descargar guía</a>`:'<span class="soon">Próximamente</span>'}</div>`}).join('')}</div>`).join('')}
+gb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;grade=b.dataset.g;try{localStorage.setItem('grado',grade)}catch(e){}drawGrades();drawSubjects()});
+drawGrades();drawSubjects();
+const SY=['π','√','∑','∞','÷','×','%','∠','△','x²','½','≈','≠','θ','∫','±'];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('section').forEach((sec,i)=>{for(let k=0;k<7;k++){const e=document.createElement('span');e.className='sym';e.textContent=SY[(i*5+k*3)%SY.length];
+ e.style.left=((k*137+i*53)%96)+'%';e.style.top=((k*61+i*29)%88)+'%';e.style.fontSize=(34+((k*17+i*7)%46))+'px';e.style.color=['#0b4f8a','#ff7a2f','#1e8a4c'][(k+i)%3];e.style.animationDelay=(-k*1.3)+'s';if(reduce)e.style.animation='none';e.setAttribute('aria-hidden','true');sec.prepend(e)}});
+document.querySelectorAll('.ruler').forEach(r=>{let h='';for(let n=0;n<40;n++)h+=`<span style="left:${n*100+4}px">${n}</span>`;r.innerHTML=h});
+
+const now=new Date();
+const d=(n)=>{const x=new Date(now.getFullYear(),now.getMonth(),now.getDate()+n);return x};
+const TASKS=[
+ {d:d(3),t:'Actividad 1 de la guía: cantidades relativas',g:'Matemáticas 7.°',s:'mat'},
+ {d:d(6),t:'Taller de fracciones equivalentes',g:'Matemáticas 6.°',s:'mat'},
+ {d:d(9),t:'Clasificar números racionales e irracionales',g:'Matemáticas 8.°',s:'mat'},
+ {d:d(13),t:'Encuesta del curso y tabla de frecuencias',g:'Estadística 10-1 y 10-2',s:'est'}];
+const M=['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
+document.getElementById('tasks').innerHTML=TASKS.map(x=>`<div class="task" style="--c:${C[x.s]}"><div class="date"><b>${x.d.getDate()}</b>${M[x.d.getMonth()]}</div><div><h3>${x.t}</h3><span class="tag">${x.g}</span></div></div>`).join('');
+let cm=now.getMonth(),cy=now.getFullYear();
+const MES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+function cal(){document.getElementById('mlabel').textContent=MES[cm]+' '+cy;const first=(new Date(cy,cm,1).getDay()+6)%7,days=new Date(cy,cm+1,0).getDate();let h='',c=0;h+='<tr>';for(let i=0;i<first;i++){h+='<td></td>';c++}
+for(let k=1;k<=days;k++){const has=TASKS.some(x=>x.d.getFullYear()===cy&&x.d.getMonth()===cm&&x.d.getDate()===k);const td=(cy===now.getFullYear()&&cm===now.getMonth()&&k===now.getDate());h+=`<td class="${has?'has':''} ${td?'today':''}">${k}</td>`;c++;if(c%7===0)h+='</tr><tr>'}
+document.getElementById('cal').innerHTML=h+'</tr>'}
+document.getElementById('prev').onclick=()=>{cm--;if(cm<0){cm=11;cy--}cal()};document.getElementById('next').onclick=()=>{cm++;if(cm>11){cm=0;cy++}cal()};cal();
+
+const RES=[['GeoGebra','Calculadora gráfica y geometría interactiva','https://www.geogebra.org/'],['Khan Academy en español','Videos y ejercicios con explicación paso a paso','https://es.khanacademy.org/math'],['PhET Simulaciones','Simulaciones de fracciones, áreas y gráficas','https://phet.colorado.edu/es/'],['Aprende en Casa · Colombia Aprende','Contenidos del Ministerio de Educación','https://www.colombiaaprende.edu.co/'],['Desmos','Graficadora en línea, fácil de usar en el celular','https://www.desmos.com/calculator?lang=es'],['Thatquiz','Ejercicios de práctica de aritmética y álgebra','https://www.thatquiz.org/es/']];
+document.getElementById('res').innerHTML=RES.map(r=>`<a href="${r[2]}" target="_blank" rel="noopener"><b>${r[0]}</b><span>${r[1]}</span></a>`).join('');
+
+const NEWS=[['Inicio del primer periodo 2027','Ya están publicadas las guías de matemáticas de 6.°, 7.° y 8.° del primer periodo. Descárgalas en la sección Guías.'],['Olimpiadas de matemáticas','Los estudiantes interesados en participar pueden inscribirse con el profesor durante el primer periodo.'],['Recomendación','Trae a clase tu guía, cuaderno, lápiz, regla y, si tienes, compás. ¡Los vamos a necesitar!']];
+document.getElementById('news').innerHTML=NEWS.map((n,i)=>`<article><time>${i===0?'Enero 2027':'Primer periodo'}</time><h3>${n[0]}</h3><p>${n[1]}</p></article>`).join('');
+
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const sg=n=>n<0?'('+String(n).replace('-','−')+')':String(n);
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+const fr=(n,d)=>{const g=gcd(n,d);n/=g;d/=g;return d===1?String(n):n+'/'+d};
+function gen(m){let q,a,w=[];
+ if(m==='ent'){const x=R(-15,15),y=R(-15,15),op=Math.random()<.5?'+':'−';a=op==='+'?x+y:x-y;q=`${sg(x)} ${op} ${sg(y)}`}
+ if(m==='mul'){const x=R(-9,9)||2,y=R(-9,9)||-3,div=Math.random()<.4;if(div){a=x;q=`${sg(x*y)} ÷ ${sg(y)}`}else{a=x*y;q=`${sg(x)} × ${sg(y)}`}}
+ if(m==='fra'){const b=R(2,6),d=R(2,6),aa=R(1,b-1),c=R(1,d-1);const n=aa*d+c*b,den=b*d;a=fr(n,den);q=`${aa}/${b} + ${c}/${d}`;w=[fr(aa+c,b+d),fr(n+b,den),fr(aa*c,b*d)].filter(x=>x!==a)}
+ if(m==='ecu'){const x=R(-6,9),k=R(2,6),b=R(-9,9);q=`${k}x ${b<0?'−':'+'} ${Math.abs(b)} = ${String(k*x+b).replace('-','−')}`;a='x = '+String(x).replace('-','−');w=[x+1,x-1,-x,x+2].filter(v=>v!==x).map(v=>'x = '+String(v).replace('-','−'))}
+ if(m==='por'){const p=[10,20,25,50,75][R(0,4)],n=R(2,40)*1000;a='$'+(n*p/100).toLocaleString('es-CO');q=`${p} % de $${n.toLocaleString('es-CO')}`;w=[n*p/1000,n*(p+10)/100,n*p/50].map(v=>'$'+Math.round(v).toLocaleString('es-CO'))}
+ if(m==='ent'||m==='mul'){const s=String(a).replace('-','−');w=[a+1,a-1,-a,a+2].filter(v=>v!==a).map(v=>String(v).replace('-','−'));a=s}
+ const opts=[a,...[...new Set(w)].filter(x=>x!==a).slice(0,3)];while(opts.length<4)opts.push(String(R(-20,20)).replace('-','−'));return {q,a,opts:opts.sort(()=>Math.random()-.5)}}
+let pts=0,streak=0,stars=0,cur;const qe=document.getElementById('q'),oe=document.getElementById('opts'),me=document.getElementById('msg'),mode=document.getElementById('mode');
+function next(){cur=gen(mode.value);qe.textContent=cur.q+(mode.value==='ecu'?'':' = ?');oe.innerHTML=cur.opts.map(o=>`<button>${o}</button>`).join('');me.textContent=''}
+oe.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||oe.dataset.lock)return;oe.dataset.lock=1;const ok=b.textContent===cur.a;b.classList.add(ok?'ok':'no');
+ if(ok){pts++;streak++;if(streak%5===0){stars++;me.textContent='¡Racha de 5! Ganaste una estrella ⭐'}else me.textContent='¡Muy bien!'}else{streak=0;[...oe.children].forEach(x=>{if(x.textContent===cur.a)x.classList.add('ok')});me.textContent='Casi. La respuesta era '+cur.a}
+ document.getElementById('pts').textContent=pts;document.getElementById('streak').textContent=streak;document.getElementById('stars').textContent=stars;setTimeout(()=>{delete oe.dataset.lock;next()},1300)});
+mode.addEventListener('change',()=>{streak=0;next()});next();
+}
+</script>
+</body>
+</html>

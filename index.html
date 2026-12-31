@@ -45,7 +45,7 @@ nav .links a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:10p
 nav .links a:hover{background:rgba(255,255,255,.14)}
 </style>
 <nav><div class="wrap"><b>Profe <span>Carlos Zambrano</span></b><div class="links">
-<a href="#inicio">Inicio</a><a href="#guias">Mis salones</a><a href="#tareas">Tareas</a><a href="#recursos">Recursos y juegos</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a></div></div></nav>
+<a href="#inicio">Inicio</a><a href="#guias">Guías de estudio</a><a href="#tareas">Tareas</a><a href="#recursos">Recursos y juegos</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a></div></div></nav>
 
 <style>
 .hero{background:var(--rio2);color:#fff;padding:0;overflow:hidden;position:relative}
@@ -131,7 +131,7 @@ nav .links a:hover{background:rgba(255,255,255,.14)}
 .note{font-size:14px;color:#5c6b7e;margin-top:16px}
 </style>
 <section id="guias"><div class="wrap">
-<h2><svg class="ic" viewBox="0 0 48 48"><path d="M4 44 L44 44 L4 4 Z" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><path d="M12 36 L24 36 L12 24 Z" fill="#f6f9fc" stroke="#14233a" stroke-width="2"/><g stroke="#14233a" stroke-width="2"><path d="M8 44v-4M14 44v-3M20 44v-4M26 44v-3M32 44v-4M38 44v-3"/></g></svg>Mis salones</h2>
+<h2><svg class="ic" viewBox="0 0 48 48"><path d="M4 44 L44 44 L4 4 Z" fill="#ffc533" stroke="#14233a" stroke-width="2.5"/><path d="M12 36 L24 36 L12 24 Z" fill="#f6f9fc" stroke="#14233a" stroke-width="2"/><g stroke="#14233a" stroke-width="2"><path d="M8 44v-4M14 44v-3M20 44v-4M26 44v-3M32 44v-4M38 44v-3"/></g></svg>Guías de estudio</h2>
 <p>Elige tu salón. Las guías se descargan en Word para imprimirlas o leerlas en el celular.</p>
 <div class="grades" id="grades"></div>
 <div class="subjects" id="subjects"></div>
@@ -261,7 +261,7 @@ document.getElementById('cal').innerHTML=h+'</tr>'}
 document.getElementById('prev').onclick=()=>{cm--;if(cm<0){cm=11;cy--}cal()};document.getElementById('next').onclick=()=>{cm++;if(cm>11){cm=0;cy++}cal()};cal();
 
 
-const NEWS=[['Guías del segundo periodo','Ya puedes descargar las guías del segundo periodo de todos los salones: matemáticas de 6.°, 7.° y 8.°; geometría de 6.°, 8.° y 10.°, y estadística de 6.°, 7.°, 8.° y 10.°. Búscalas en Mis salones.'],['Inicio del primer periodo 2027','Ya están publicadas las guías del primer periodo: matemáticas de 6.°, 7.° y 8.°; geometría de 6.°, 8.° y 10.°, y estadística de 6.°, 7.°, 8.° y 10.°. Descárgalas en la sección Guías.'],['Olimpiadas de matemáticas','Los estudiantes interesados en participar pueden inscribirse con el profesor durante el primer periodo.'],['Recomendación','Trae a clase tu guía, cuaderno, lápiz, regla y, si tienes, compás. ¡Los vamos a necesitar!']];
+const NEWS=[['Guías del segundo periodo','Ya puedes descargar las guías del segundo periodo de todos los salones: matemáticas de 6.°, 7.° y 8.°; geometría de 6.°, 8.° y 10.°, y estadística de 6.°, 7.°, 8.° y 10.°. Búscalas en Guías de estudio.'],['Inicio del primer periodo 2027','Ya están publicadas las guías del primer periodo: matemáticas de 6.°, 7.° y 8.°; geometría de 6.°, 8.° y 10.°, y estadística de 6.°, 7.°, 8.° y 10.°. Descárgalas en la sección Guías.'],['Olimpiadas de matemáticas','Los estudiantes interesados en participar pueden inscribirse con el profesor durante el primer periodo.'],['Recomendación','Trae a clase tu guía, cuaderno, lápiz, regla y, si tienes, compás. ¡Los vamos a necesitar!']];
 document.getElementById('news').innerHTML=NEWS.map((n,i)=>`<article><time>${['Segundo periodo','Enero 2027'][i]||'Primer periodo'}</time><h3>${n[0]}</h3><p>${n[1]}</p></article>`).join('');
 
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
